@@ -1,0 +1,74 @@
+/* 🌟 Global styles */
+body {
+  background-color: #f4f6f8;
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* 🌟 Main container */
+.main-container {
+  max-width: 900px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 30px;
+  text-align: center;
+}
+
+/* 🌟 Title */
+.title {
+  color: #2f3e46;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+/* 🌟 Card container */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+/* 🌟 Individual student cards */
+.student-card {
+  background-color: #f9fafb;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.student-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌟 Text styling */
+.student-name {
+  color: #0077b6;
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.student-info {
+  color: #333;
+  font-size: 0.95rem;
+  margin: 4px 0;
+}
+
+input {
+  margin: 5px;
+  padding: 5px;
+}
+
+button {
+  margin-left: 10px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+ul li {
+  margin-bottom: 8px;
+}
